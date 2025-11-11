@@ -1,0 +1,21 @@
+{
+  "applinks": {
+      "apps": [],
+      "details": [
+      {
+        "appID": "8TJ57UHP9N.io.upbase.appdc",
+        "paths": ["*"]
+      },
+      {
+        "appID": "8TJ57UHP9N.io.upbase.appdcstg",
+        "paths": ["*"]
+      }
+    ]
+  },
+  "webcredentials": {
+      "apps": [ 
+        "8TJ57UHP9N.io.upbase.appdc",
+        "8TJ57UHP9N.io.upbase.appdcstg" 
+      ]
+   }
+}
